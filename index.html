@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trenton Gromm | Production Sound Mixer and Boom Operator, Los Angeles</title>
+<meta name="description" content="Trenton Gromm is a production sound mixer and boom operator based in Los Angeles, recording clean dialogue for film, TV, and commercials.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f3f2ee;
+    --ink: #17191c;
+    --muted: #5d6268;
+    --line: #d6d4cc;
+    --signal: #e4402a;
+    --surface: #ffffff;
+    --display: "Archivo", "Arial Narrow", Arial, sans-serif;
+    --text: "Newsreader", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #121416;
+      --ink: #f1efe9;
+      --muted: #a2a7ad;
+      --line: #2e3237;
+      --signal: #ff6a55;
+      --surface: #1b1e21;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--text);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+  .wrap { width: min(1120px, 100% - 3rem); margin-inline: auto; }
+
+  /* Header */
+  header.site {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.5rem 0;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  header.site nav { display: flex; gap: 1.75rem; }
+  header.site a { text-decoration: none; }
+  header.site nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+  /* Hero */
+  .hero { padding: clamp(3rem, 9vw, 7rem) 0 clamp(3rem, 7vw, 5rem); }
+  h1 {
+    margin: 0;
+    font-family: var(--display);
+    font-stretch: 75%;
+    font-weight: 900;
+    font-size: clamp(3rem, 10.5vw, 9rem);
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  h1 .role { display: block; color: var(--signal); }
+  .hero-foot {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 1.5rem;
+    margin-top: clamp(2rem, 5vw, 3.5rem);
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--ink);
+  }
+  .hero-foot p { margin: 0; max-width: 34ch; color: var(--muted); }
+
+  .btn {
+    display: inline-block;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    background: var(--signal);
+    color: #fff;
+    padding: 1rem 1.9rem;
+    border-radius: 999px;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); background: var(--ink); color: var(--paper); }
+
+  /* Sections */
+  section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+  h2 {
+    margin: 0 0 1.5rem;
+    font-family: var(--display);
+    font-stretch: 85%;
+    font-weight: 800;
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+  .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(1.5rem, 5vw, 4rem); }
+  .about-grid p { margin: 0 0 1.1rem; max-width: 60ch; }
+  .facts { margin: 0; padding: 0; list-style: none; font-family: var(--display); font-weight: 500; font-size: 1rem; }
+  .facts li { padding: .8rem 0; border-top: 1px solid var(--line); }
+  .facts li:last-child { border-bottom: 1px solid var(--line); }
+  .facts span { display: block; color: var(--muted); font-weight: 500; font-size: .9rem; }
+
+  /* Portfolio */
+  #work { border-top: 1px solid var(--line); }
+  .work-intro { max-width: 52ch; color: var(--muted); margin: 0 0 2.5rem; }
+  .projects { list-style: none; margin: 0; padding: 0; }
+  .project {
+    display: grid;
+    grid-template-columns: 5rem 1.3fr 1fr;
+    gap: 1.5rem;
+    align-items: baseline;
+    padding: 1.6rem 0;
+    border-top: 1px solid var(--line);
+  }
+  .project:last-child { border-bottom: 1px solid var(--line); }
+  .project .year { font-family: var(--display); font-weight: 600; color: var(--muted); }
+  .project h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-stretch: 85%;
+    font-weight: 800;
+    font-size: clamp(1.4rem, 2.6vw, 2rem);
+    line-height: 1.1;
+  }
+  .project .role-tag { font-family: var(--display); font-weight: 600; font-size: .95rem; color: var(--signal); margin-top: .35rem; }
+  .project p { margin: 0; color: var(--muted); font-size: 1.05rem; }
+  .gear {
+    margin-top: 2.5rem;
+    padding: 1.5rem 1.75rem;
+    background: var(--surface);
+    border-left: 4px solid var(--signal);
+    font-size: 1.05rem;
+  }
+  .gear strong { font-family: var(--display); font-weight: 700; }
+
+  /* Contact */
+  #contact { background: var(--ink); color: var(--paper); }
+  #contact h2 { font-size: clamp(2.4rem, 7vw, 5.5rem); font-stretch: 75%; font-weight: 900; line-height: .95; max-width: 14ch; }
+  #contact p { max-width: 44ch; color: color-mix(in srgb, var(--paper) 75%, transparent); margin: 0 0 2rem; }
+  #contact .btn:hover { background: var(--paper); color: var(--ink); }
+  .email { display: block; margin-top: 1.5rem; font-family: var(--display); font-weight: 600; }
+
+  footer {
+    padding: 1.5rem 0 2rem;
+    background: var(--ink); color: color-mix(in srgb, var(--paper) 60%, transparent);
+    font-family: var(--display); font-size: .9rem;
+  }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; border-top: 1px solid color-mix(in srgb, var(--paper) 20%, transparent); padding-top: 1.25rem; }
+
+  @media (max-width: 760px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .project { grid-template-columns: 1fr; gap: .4rem; }
+    header.site nav { gap: 1.1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="site">
+    <a href="#top">Trenton Gromm</a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Trenton Gromm, <span class="role">Production sound mixer and boom operator</span></h1>
+      <div class="hero-foot">
+        <p>Clean dialogue, captured on set, for film, television, and commercials in Los Angeles.</p>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <section id="about" aria-labelledby="about-h" style="padding-top:clamp(2rem,5vw,3.5rem)">
+      <div class="about-grid">
+        <h2 id="about-h">The person behind the mic.</h2>
+        <div>
+          <p>I record the sound that every other department later builds on. As a production sound mixer and boom operator, my job is to capture clear, usable dialogue in whatever the location throws at us, from quiet interiors to windy rooftops.</p>
+          <p>I work quickly, stay out of the way of the camera team, and keep the set calm. Editors and re-recording mixers get tracks they can trust, with organized sound reports and clean metadata.</p>
+          <ul class="facts" style="margin-top:1.75rem">
+            <li><span>Based in</span>Los Angeles, California</li>
+            <li><span>Roles</span>Production sound mixer, boom operator</li>
+            <li><span>Works on</span>Features, series, shorts, commercials, music videos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<section id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">Selected sound work</h2>
+    <p class="work-intro">A sample of recent credits. Replace these placeholder entries with real projects, and ask for a full credit list and reel on request.</p>
+    <ol class="projects">
+      <li class="project">
+        <span class="year">2026</span>
+        <div>
+          <h3>Project title one</h3>
+          <div class="role-tag">Production sound mixer</div>
+        </div>
+        <p>Feature film. Multi-location shoot, wireless and boom coverage for dialogue-heavy scenes.</p>
+      </li>
+      <li class="project">
+        <span class="year">2025</span>
+        <div>
+          <h3>Project title two</h3>
+          <div class="role-tag">Boom operator</div>
+        </div>
+        <p>Streaming series. Moving two-camera coverage with tight blocking and shared sets.</p>
+      </li>
+      <li class="project">
+        <span class="year">2025</span>
+        <div>
+          <h3>Project title three</h3>
+          <div class="role-tag">Production sound mixer</div>
+        </div>
+        <p>National commercial campaign. Fast turnaround, run-and-gun exteriors, and playback on set.</p>
+      </li>
+      <li class="project">
+        <span class="year">2024</span>
+        <div>
+          <h3>Project title four</h3>
+          <div class="role-tag">Boom operator</div>
+        </div>
+        <p>Short film. Low-budget night shoot with practical lighting and limited crew.</p>
+      </li>
+    </ol>
+    <div class="gear">
+      <strong>Kit:</strong> Multitrack field recorder and mixer, wireless lavaliers, shotgun and hypercardioid boom mics, timecode sync, and a full set of wind protection. Gear list available on request.
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Let's make it sound right.</h2>
+    <p>Have a shoot coming up? Tell me the dates, location, and format, and I'll get back to you with availability and a rate.</p>
+    <a class="btn" href="mailto:hello@trentonsound.com?subject=Sound%20inquiry">Email Trenton</a>
+    <a class="email" href="mailto:hello@trentonsound.com">hello@trentonsound.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Trenton Gromm</span>
+    <span>trentonsound.com &middot; Los Angeles, CA</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
