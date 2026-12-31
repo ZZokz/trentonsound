@@ -3,27 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Website in a Box | Automotive &amp; Restaurant Websites | TS Productions</title>
+<title>Website Development by Daniel Gromm | TS Productions</title>
 <meta name="description" content="Custom websites for auto shops and restaurants, built from scratch, hosted on Cloudflare and handed to you to own. One price, no monthly fee from us. Free logo refresh included.">
 <link rel="icon" type="image/png" href="/img/ts-logo.png">
 <link rel="stylesheet" href="/assets/pkg.css">
+<style>
+.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:22px}
+.pf a,.pf div.item{display:block;text-decoration:none;color:var(--white);background:var(--panel);border:1px solid var(--hair);border-radius:6px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.pf a:hover{transform:translateY(-2px);box-shadow:0 0 26px rgba(212,175,55,.25)}
+.pf img,.pf .mock{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.pf .cap{padding:14px 16px}
+.pf .cap b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:600}
+.pf .cap span{font-size:14px;color:var(--muted)}
+.pf .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--gold2);color:var(--gold3);margin-bottom:6px}
+.pf .mock{background:#0f4a34;display:flex;flex-direction:column;justify-content:center;padding:8%;color:#fff;font-family:"Cormorant Garamond",Georgia,serif}
+.pf .mock em{font-style:normal;color:#f2b33d;font-family:"Inter",sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.pf .mock strong{font-size:40px;font-weight:600;line-height:1.05;margin:6px 0}
+.pf .mock small{font-family:"Inter",sans-serif;font-size:13px;opacity:.85}
+.pf .mock i{display:inline-block;margin-top:14px;background:#d6402b;color:#fff;font:600 12px "Inter",sans-serif;padding:8px 14px;border-radius:999px;font-style:normal;width:max-content}
+</style>
 </head>
 <body>
 <header class="top">
   <a class="brand" href="/">TS Productions <span>· Websites</span></a>
-  <nav><a href="#packages">Packages</a><a href="#addons">Add-ons</a><a href="/start">Sign up</a></nav>
+  <nav><a href="#work">Our work</a><a href="#packages">Packages</a><a href="#addons">Add-ons</a><a href="/start">Sign up</a></nav>
 </header>
 
 <div class="wrap">
   <img class="logo" src="/img/ts-logo.png" alt="TS Productions" width="600" height="336">
   <div class="hero">
-    <div class="tagline">Website in a Box</div>
+    <div class="tagline">Website Development · Designed by Daniel Gromm</div>
     <h1>Your website, built and handed to you</h1>
     <div class="rule"></div>
     <p class="lead">A custom site built from scratch for your shop or restaurant. We set it up on fast Cloudflare hosting in your name, hand you the keys, and step away. One price. No monthly fee from us.</p>
     <p style="margin-top:22px"><a class="btn solid" href="/start">Sign up in 1 minute</a></p>
     <p style="margin-top:12px"><span class="badge">Free logo refresh with every website</span></p>
   </div>
+
+    <section id="work">
+    <h2 style="text-align:center">Websites designed by Daniel Gromm</h2>
+    <p class="lead" style="text-align:center">Daniel has run Dent Dynamics since 1993 and builds his own websites. Here is his work, live sites first, then concept sites made for local businesses.</p>
+    <div class="pf">
+      <a href="https://dentdynamics.net" target="_blank" rel="noopener"><img src="/img/portfolio/dd-live.jpg" alt="Dent Dynamics website home page" loading="lazy"><div class="cap"><span class="tag">Live</span><b>Dent Dynamics</b><span>Paintless dent repair, Santa Rosa. Photo estimates, booking and gift cards.</span></div></a>
+      <a href="https://motopdr.com" target="_blank" rel="noopener"><img src="/img/portfolio/motopdr.jpg" alt="Moto PDR website home page" loading="lazy"><div class="cap"><span class="tag">Live</span><b>Moto PDR</b><span>Motorcycle tank dent repair, with mail-in estimates and training sign-up.</span></div></a>
+      <a href="https://motometaltools.com" target="_blank" rel="noopener"><img src="/img/portfolio/mmt.jpg" alt="Moto Metal Tools website home page" loading="lazy"><div class="cap"><span class="tag">Live</span><b>Moto Metal Tools</b><span>Online store for Daniel's American-made PDR tools.</span></div></a>
+      <div class="item"><img src="/img/portfolio/dd-new.jpg" alt="Classic red Corvette in front of the Dent Dynamics sign, from the new Dent Dynamics site" loading="lazy"><div class="cap"><span class="tag">In progress</span><b>Dent Dynamics, new site</b><span>A rebuild from scratch with a heritage timeline, x-ray views of panels and a price tool.</span></div></div>
+      <div class="item"><img src="/img/portfolio/cotati.jpg" alt="Cotati Performance concept site: Honest import repair that saves you money" loading="lazy"><div class="cap"><span class="tag">Concept work</span><b>Cotati Performance</b><span>Import repair shop in Rohnert Park. Built around saving customers money, plus a Google profile.</span></div></div>
+      <div class="item"><div class="mock" role="img" aria-label="Tomi Thai concept site preview"><em>Thai kitchen · Windsor</em><strong>Tomi Thai</strong><small>Full menu, gift cards and rewards</small><i>Order online</i></div><div class="cap"><span class="tag">Concept work</span><b>Tomi Thai</b><span>Restaurant site with commission-free ordering through Square, gift cards and rewards.</span></div></div>
+    </div>
+    <p style="text-align:center;margin-top:14px;font-size:13px;color:var(--muted)">Concept sites are samples made by TS Productions, not those businesses' official websites.</p>
+  </section>
 
   <section id="packages">
     <div class="grid">
