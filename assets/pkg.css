@@ -1,0 +1,68 @@
+@font-face{font-family:"Cormorant Garamond";font-weight:300 800;font-display:swap;src:url(/fonts/cormorant.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:300 800;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+:root{--bg:#060607;--panel:#0d0d0f;--gold:#C9A227;--gold2:#D4AF37;--gold3:#E8CB7A;--white:#F4F1EA;--muted:#B8B2A6;--hair:rgba(212,175,55,.38);--err:#ff8a7a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background-image:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(232,203,122,.10),transparent 70%)}
+a{color:var(--gold3)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:1080px;margin:0 auto}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:.3em;font-size:15px;text-transform:uppercase;color:var(--white);text-decoration:none}
+.brand span{color:var(--gold3)}
+.top nav a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:18px}
+.top nav a:hover{color:var(--gold3)}
+.logo{display:block;margin:18px auto 0;width:min(220px,50vw);height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.8))}
+.hero{text-align:center;padding:24px 0 30px}
+.tagline{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold3);padding:6px 16px;border:1px solid var(--hair);border-radius:999px;margin-bottom:14px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:.02em;line-height:1.08;margin:0 0 12px}
+h1{font-size:clamp(36px,6vw,64px)}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:24px;color:var(--gold3)}
+.rule{width:120px;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);margin:16px auto}
+.lead{max-width:640px;margin:0 auto;color:var(--muted);font-size:17px}
+.btn{display:inline-block;font:inherit;font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:14px 24px;border-radius:999px;cursor:pointer;border:1px solid var(--gold2);background:transparent;color:var(--gold3);text-decoration:none;text-align:center;transition:background .2s,box-shadow .2s}
+.btn:hover{background:rgba(212,175,55,.14);box-shadow:0 0 22px rgba(212,175,55,.28)}
+.btn.solid{background:linear-gradient(180deg,var(--gold3),var(--gold));color:#0a0a0a;border-color:var(--gold3)}
+.btn[disabled]{opacity:.5;cursor:wait}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--hair);border-radius:6px;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.card .price{font-family:"Cormorant Garamond",Georgia,serif;font-size:46px;color:var(--white);line-height:1;margin:6px 0 4px}
+.card .price small{font-family:"Inter",sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.card ul{padding-left:18px;margin:14px 0;color:#ddd8cc}
+.card li{margin:5px 0}
+.kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold3)}
+section{padding:42px 0}
+.table{width:100%;border-collapse:collapse;margin-top:10px}
+.table td,.table th{padding:12px 10px;border-bottom:1px solid rgba(212,175,55,.2);text-align:left}
+.table th{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.table td:last-child{text-align:right;font-family:"Cormorant Garamond",serif;font-size:24px}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid rgba(212,175,55,.2);border-radius:6px;padding:18px}
+.steps li::before{content:counter(s);display:block;font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--gold3);line-height:1}
+.badge{display:inline-block;background:linear-gradient(180deg,var(--gold3),var(--gold));color:#0a0a0a;font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.cta{text-align:center;padding:46px 0 60px}
+footer{border-top:1px solid rgba(212,175,55,.2);padding:24px 22px;text-align:center;color:var(--muted);font-size:13px}
+/* form */
+.formcard{max-width:720px;margin:0 auto 60px}
+.progress{height:4px;background:rgba(255,255,255,.08);border-radius:4px;overflow:hidden;margin:6px 0 18px}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold3));transition:width .4s}
+.stepinfo{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+fieldset{border:0;padding:0;margin:0;display:none}
+fieldset.on{display:block}
+legend{font-family:"Cormorant Garamond",Georgia,serif;font-size:32px;margin-bottom:6px;padding:0}
+.hint{color:var(--muted);font-size:14px;margin:0 0 18px}
+label{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;margin:16px 0 6px;color:#e9e4d8}
+label .opt{font-weight:400;color:var(--muted)}
+input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;font:inherit;font-size:16px;color:var(--white);background:#121215;border:1px solid rgba(212,175,55,.3);border-radius:6px;padding:12px 14px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold3);box-shadow:0 0 0 3px rgba(212,175,55,.2)}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.choice{display:flex;gap:10px;align-items:flex-start;margin:0;padding:14px;border:1px solid rgba(212,175,55,.3);border-radius:6px;background:#121215;cursor:pointer;font-weight:500}
+.choice input{margin-top:4px;accent-color:var(--gold2)}
+.choice small{display:block;color:var(--muted);font-weight:400}
+.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.note{border-left:2px solid var(--gold2);padding:10px 14px;background:rgba(212,175,55,.06);font-size:14px;color:#ddd8cc;margin:18px 0}
+.msg{margin-top:14px;font-size:14px}
+.msg.err{color:var(--err)}
+.hp{position:absolute;left:-9999px}
+@media (max-width:600px){.top nav a{margin-left:10px;letter-spacing:.14em}.card{padding:20px}}

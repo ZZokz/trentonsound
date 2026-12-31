@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign up | Website in a Box | TS Productions</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/img/ts-logo.png">
+<link rel="stylesheet" href="/assets/pkg.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/websites">TS Productions <span>· Websites</span></a>
+  <nav><a href="/websites">Packages</a></nav>
+</header>
+
+<div class="wrap">
+  <div class="hero" style="padding-bottom:10px">
+    <div class="tagline">Website in a Box</div>
+    <h1 id="title">Let's build your website</h1>
+    <p class="lead" id="sub">Start with the basics. It takes one minute.</p>
+  </div>
+
+  <div class="card formcard">
+    <div class="stepinfo" id="stepinfo">Step 1</div>
+    <div class="progress"><i id="bar"></i></div>
+
+    <form id="f" novalidate>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <!-- STEP 1: sign up -->
+      <fieldset data-step="start">
+        <legend>Sign up</legend>
+        <p class="hint">We'll email you a copy and follow up within one business day.</p>
+        <label for="name">Your name</label>
+        <input id="name" name="Name" type="text" autocomplete="name" required>
+        <label for="business">Business name</label>
+        <input id="business" name="Business" type="text" autocomplete="organization" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="phone">Phone</label>
+        <input id="phone" name="Phone" type="tel" autocomplete="tel" required>
+        <label>Which package?</label>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="Package" value="Automotive" required> <span>Automotive website<small>$2,500 one time</small></span></label>
+          <label class="choice"><input type="radio" name="Package" value="Restaurant"> <span>Restaurant website<small>$2,500 one time</small></span></label>
+        </div>
+        <label>Add-ons <span class="opt">(optional)</span></label>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="Add-ons" value="Photo shoot"> <span>Photo shoot<small>$750</small></span></label>
+          <label class="choice"><input type="checkbox" name="Add-ons" value="Video shoot"> <span>Video shoot<small>$1,500</small></span></label>
+          <label class="choice"><input type="checkbox" name="Add-ons" value="New logo design"> <span>New logo design<small>$295, if you have no logo</small></span></label>
+        </div>
+        <div class="note">Every website includes a free logo refresh. Website, photo and video together are $4,250.</div>
+      </fieldset>
+
+      <!-- STEP 2 -->
+      <fieldset data-step="basics">
+        <legend>Your business</legend>
+        <p class="hint">Skip anything you're not sure about. Your answers save on this device as you go.</p>
+        <label>Who makes the final call on the website? <span class="opt">(if not you)</span></label>
+        <input name="Decision maker" type="text">
+        <label>Best way and time to reach you</label>
+        <input name="Best contact time" type="text">
+        <label>Business address</label>
+        <input name="Address" type="text" autocomplete="street-address">
+        <label>Do customers come to you, or do you go to them?</label>
+        <select name="Location type"><option value="">Choose</option><option>They come to us</option><option>We go to them</option><option>Both</option></select>
+        <label>Public phone and email for the website</label>
+        <input name="Public phone and email" type="text">
+        <label>Year you started, and your story in a few sentences</label>
+        <textarea name="Story"></textarea>
+        <label>What makes you different from others like you?</label>
+        <textarea name="What makes you different"></textarea>
+      </fieldset>
+
+      <!-- STEP 3 -->
+      <fieldset data-step="brand">
+        <legend>Logo and look</legend>
+        <p class="hint">Your free logo refresh starts from what you have.</p>
+        <label>Do you have a logo?</label>
+        <select name="Logo"><option value="">Choose</option><option>Yes, refresh it</option><option>Yes, keep it as is</option><option>No, I need one</option></select>
+        <label>Brand colors <span class="opt">(names or codes)</span></label>
+        <input name="Brand colors" type="text">
+        <label>Fonts you use, tagline or slogan</label>
+        <input name="Fonts and tagline" type="text">
+        <div class="note">Email your logo files (best: SVG, AI or EPS; otherwise a large PNG) to <a href="mailto:hi@trentonsound.com">hi@trentonsound.com</a> with your business name in the subject.</div>
+      </fieldset>
+
+      <!-- STEP 4 -->
+      <fieldset data-step="domain">
+        <legend>Domain and email</legend>
+        <div class="note">Never send us passwords. When it's time, we'll ask you to add us as a user, and we remove ourselves after launch.</div>
+        <label>Your domain name <span class="opt">(like yourshop.com), or "need one"</span></label>
+        <input name="Domain" type="text">
+        <label>Where is it registered? <span class="opt">(GoDaddy, Namecheap, Cloudflare, not sure)</span></label>
+        <input name="Registrar" type="text">
+        <label>Current website and who hosts it <span class="opt">(if any)</span></label>
+        <input name="Current website" type="text">
+        <label>Business email service <span class="opt">(Google Workspace, Outlook, Gmail, none)</span></label>
+        <input name="Email service" type="text">
+        <label>Which email should new leads go to?</label>
+        <input name="Lead email" type="text">
+      </fieldset>
+
+      <!-- STEP 5 -->
+      <fieldset data-step="pages">
+        <legend>Pages and services</legend>
+        <label>Pages you want</label>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="Pages" value="Home" checked> <span>Home</span></label>
+          <label class="choice"><input type="checkbox" name="Pages" value="About"> <span>About</span></label>
+          <label class="choice"><input type="checkbox" name="Pages" value="Services or Menu"> <span>Services or Menu</span></label>
+          <label class="choice"><input type="checkbox" name="Pages" value="Gallery"> <span>Gallery</span></label>
+          <label class="choice"><input type="checkbox" name="Pages" value="Reviews"> <span>Reviews</span></label>
+          <label class="choice"><input type="checkbox" name="Pages" value="FAQ"> <span>FAQ</span></label>
+          <label class="choice"><input type="checkbox" name="Pages" value="Contact"> <span>Contact</span></label>
+        </div>
+        <label>Your services or main dishes, with prices or price ranges</label>
+        <textarea name="Services and prices" placeholder="Or write: I'll email my price list"></textarea>
+        <label>Top three to feature first</label>
+        <input name="Top three" type="text">
+        <label>Specials, warranties or guarantees</label>
+        <input name="Specials and guarantees" type="text">
+        <label>Questions customers ask you most, with your answers</label>
+        <textarea name="Common questions"></textarea>
+      </fieldset>
+
+      <!-- STEP 6a: automotive -->
+      <fieldset data-step="auto" data-for="Automotive">
+        <legend>About your shop</legend>
+        <label>Services you offer</label>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="Auto services" value="Paintless dent repair"> <span>Paintless dent repair</span></label>
+          <label class="choice"><input type="checkbox" name="Auto services" value="Collision and paint"> <span>Collision and paint</span></label>
+          <label class="choice"><input type="checkbox" name="Auto services" value="Detailing"> <span>Detailing</span></label>
+          <label class="choice"><input type="checkbox" name="Auto services" value="Tint or wraps"> <span>Tint or wraps</span></label>
+          <label class="choice"><input type="checkbox" name="Auto services" value="Mechanical"> <span>Mechanical</span></label>
+          <label class="choice"><input type="checkbox" name="Auto services" value="Other"> <span>Other</span></label>
+        </div>
+        <label>Shop, mobile, or both?</label>
+        <select name="Shop or mobile"><option value="">Choose</option><option>Shop</option><option>Mobile</option><option>Both</option></select>
+        <label>Do you work with insurance? Which companies?</label>
+        <input name="Insurance work" type="text">
+        <label>Vehicles you specialize in, or won't take</label>
+        <input name="Vehicles" type="text">
+        <label>Do you give estimates from photos?</label>
+        <select name="Photo estimates"><option value="">Choose</option><option>Yes</option><option>No</option></select>
+        <label>Certifications, warranty and financing</label>
+        <input name="Certifications warranty financing" type="text">
+        <div class="note">Before and after photo pairs sell auto work best. Email them to <a href="mailto:hi@trentonsound.com">hi@trentonsound.com</a>.</div>
+      </fieldset>
+
+      <!-- STEP 6b: restaurant -->
+      <fieldset data-step="rest" data-for="Restaurant">
+        <legend>About your restaurant</legend>
+        <label>Type of food, and price range</label>
+        <input name="Cuisine and price range" type="text">
+        <label>Your point-of-sale system</label>
+        <select name="POS"><option value="">Choose</option><option>Square</option><option>Toast</option><option>Clover</option><option>None yet</option><option>Other</option></select>
+        <label>Online ordering today</label>
+        <select name="Online ordering now"><option value="">Choose</option><option>Delivery apps only</option><option>Through our POS</option><option>Both</option><option>None yet</option></select>
+        <label class="choice" style="margin-top:12px"><input type="checkbox" name="Wants commission-free ordering" value="Yes" checked> <span>Set up commission-free ordering on my own website</span></label>
+        <label>Delivery apps you use <span class="opt">(paste links)</span></label>
+        <textarea name="Delivery app links"></textarea>
+        <label>Reservations</label>
+        <input name="Reservations" type="text" placeholder="OpenTable, Resy, Tock, Yelp, Google link, or walk-ins only">
+        <label>Dietary and allergen notes you want shown</label>
+        <textarea name="Dietary and allergens"></textarea>
+        <label>Kitchen and bar hours, holiday closures</label>
+        <textarea name="Restaurant hours"></textarea>
+        <label>Catering and private events <span class="opt">(menu, minimums, room size)</span></label>
+        <textarea name="Catering and events"></textarea>
+        <label>Gift card link, regular specials, recurring events</label>
+        <textarea name="Gift cards specials events"></textarea>
+        <label>Jobs you hire for, and newsletter or loyalty tool</label>
+        <input name="Jobs and newsletter" type="text">
+        <label>Parking, patio and accessibility details</label>
+        <input name="Parking and access" type="text">
+        <div class="note">Email every current menu with prices (photos are fine) to <a href="mailto:hi@trentonsound.com">hi@trentonsound.com</a>.</div>
+      </fieldset>
+
+      <!-- STEP 7 -->
+      <fieldset data-step="people">
+        <legend>People, reviews and area</legend>
+        <label>Team members to show <span class="opt">(name, role, short bio)</span></label>
+        <textarea name="Team"></textarea>
+        <label>Links to your Google, Yelp or Facebook reviews</label>
+        <textarea name="Review links"></textarea>
+        <label>Three to five favorite reviews <span class="opt">(paste them)</span></label>
+        <textarea name="Favorite reviews"></textarea>
+        <label>Cities or areas you serve</label>
+        <input name="Service area" type="text">
+        <label>Regular hours</label>
+        <textarea name="Hours"></textarea>
+        <label>Do you take bookings online now? Which tool?</label>
+        <input name="Booking tool" type="text" placeholder="Square Appointments, Calendly, none">
+      </fieldset>
+
+      <!-- STEP 8 -->
+      <fieldset data-step="online">
+        <legend>Online and legal</legend>
+        <label>Social media links</label>
+        <textarea name="Social links" placeholder="Facebook, Instagram, TikTok, YouTube"></textarea>
+        <label>Google Business Profile link</label>
+        <input name="Google Business Profile" type="text">
+        <label>What should the contact form ask?</label>
+        <input name="Contact form fields" type="text" placeholder="Name, phone, email, service, message">
+        <label>License numbers or disclaimers you must show</label>
+        <input name="Licenses and disclaimers" type="text">
+        <label>Your own terms, refund or warranty wording <span class="opt">(if any)</span></label>
+        <textarea name="Terms wording"></textarea>
+      </fieldset>
+
+      <!-- STEP 9: shoots -->
+      <fieldset data-step="shoot" data-for="shoot">
+        <legend>Your photo and video shoot</legend>
+        <label>Must-have shots <span class="opt">(people, work in progress, dishes, vehicles, the space)</span></label>
+        <textarea name="Shot list"></textarea>
+        <label>Shoot location and best day and time</label>
+        <input name="Shoot location and time" type="text">
+        <label>Who will be on camera?</label>
+        <input name="On camera" type="text">
+        <label>For video: what should it say, and music you like</label>
+        <textarea name="Video message and music"></textarea>
+        <div class="note">Everyone on camera signs a simple release on shoot day.</div>
+      </fieldset>
+
+      <!-- STEP 10 -->
+      <fieldset data-step="goals">
+        <legend>Goals and timing</legend>
+        <label>The main thing your website should do</label>
+        <select name="Main goal"><option value="">Choose</option><option>Get calls</option><option>Get bookings or reservations</option><option>Get estimate requests</option><option>Take online orders</option><option>Look professional</option></select>
+        <label>Your ideal customer</label>
+        <input name="Ideal customer" type="text">
+        <label>Two or three competitors' websites</label>
+        <textarea name="Competitors"></textarea>
+        <label>Websites you like, and what you like about them</label>
+        <textarea name="Sites you like"></textarea>
+        <label>Anything you don't want on your site</label>
+        <input name="Avoid" type="text">
+        <label>Your deadline, and why</label>
+        <input name="Deadline" type="text">
+        <label>Anything else we should know</label>
+        <textarea name="Anything else"></textarea>
+      </fieldset>
+
+      <!-- DONE -->
+      <fieldset data-step="done">
+        <legend>You're all set</legend>
+        <p>Thank you. We have everything we need to start. Here's what happens next:</p>
+        <ol>
+          <li>We call or email you within one business day.</li>
+          <li>Email your files to <a href="mailto:hi@trentonsound.com">hi@trentonsound.com</a>: logo, photos, menus or price lists.</li>
+          <li>Your first preview arrives on a private link within 14 days.</li>
+        </ol>
+        <p><a class="btn" href="/websites">Back to packages</a></p>
+      </fieldset>
+
+      <div class="navrow" id="navrow">
+        <button type="button" class="btn" id="back">Back</button>
+        <button type="submit" class="btn solid" id="next">Sign up</button>
+      </div>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<footer>TS Productions · <a href="/">Main site</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer>
+
+<script>
+(function () {
+  "use strict";
+  // Submissions go to this inbox through FormSubmit (free, no account).
+  // The first submission sends a one-time confirmation email to this address; click it once.
+  var ENDPOINT = "https://formsubmit.co/ajax/hi@trentonsound.com";
+  var KEY = "ts-website-intake";
+  var form = document.getElementById("f");
+  var all = Array.prototype.slice.call(form.querySelectorAll("fieldset"));
+  var bar = document.getElementById("bar"), info = document.getElementById("stepinfo");
+  var back = document.getElementById("back"), next = document.getElementById("next");
+  var msg = document.getElementById("msg"), navrow = document.getElementById("navrow");
+  var state = { step: 0, lead: false };
+
+  function val(name) { var el = form.querySelector('[name="' + name + '"]:checked') || form.querySelector('[name="' + name + '"]:not([type=radio]):not([type=checkbox])'); return el ? el.value : ""; }
+  function hasShoot() { return Array.prototype.some.call(form.querySelectorAll('[name="Add-ons"]:checked'), function (c) { return /shoot/i.test(c.value); }); }
+  function steps() {
+    var pkg = val("Package");
+    return all.filter(function (fs) {
+      var f = fs.getAttribute("data-for");
+      if (!f) return true;
+      if (f === "shoot") return hasShoot();
+      return f === pkg;
+    });
+  }
+  function collect() {
+    var data = {};
+    Array.prototype.forEach.call(form.elements, function (el) {
+      if (!el.name || el.name === "_honey") return;
+      if ((el.type === "checkbox" || el.type === "radio") && !el.checked) return;
+      if (!el.value) return;
+      data[el.name] = data[el.name] ? data[el.name] + ", " + el.value : el.value;
+    });
+    return data;
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify({ v: collect(), step: state.step, lead: state.lead })); } catch (e) {} }
+  function restore() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || "null"); if (!s) return;
+      Object.keys(s.v).forEach(function (k) {
+        var vals = String(s.v[k]).split(", ");
+        form.querySelectorAll('[name="' + k + '"]').forEach(function (el) {
+          if (el.type === "checkbox" || el.type === "radio") el.checked = vals.indexOf(el.value) > -1;
+          else el.value = s.v[k];
+        });
+      });
+      state.lead = !!s.lead; state.step = s.lead ? Math.max(1, s.step || 1) : 0;
+    } catch (e) {}
+  }
+  function show() {
+    var list = steps(); if (state.step >= list.length) state.step = list.length - 1;
+    var cur = list[state.step];
+    all.forEach(function (fs) { fs.classList.toggle("on", fs === cur); });
+    var name = cur.getAttribute("data-step"), total = list.length - 1;
+    var done = name === "done";
+    bar.style.width = (done ? 100 : Math.round(state.step / total * 100)) + "%";
+    info.textContent = done ? "Finished" : name === "start" ? "Step 1 of " + total + " · 1 minute" : "Step " + (state.step + 1) + " of " + total;
+    back.style.visibility = state.step > 1 && !done ? "visible" : "hidden";
+    navrow.style.display = done ? "none" : "flex";
+    next.textContent = name === "start" ? "Sign up" : list[state.step + 1] && list[state.step + 1].getAttribute("data-step") === "done" ? "Send my answers" : "Save and continue";
+    document.getElementById("title").textContent = name === "start" ? "Let's build your website" : done ? "Thank you" : "Tell us about your business";
+    document.getElementById("sub").textContent = name === "start" ? "Start with the basics. It takes one minute." : done ? "We'll be in touch within one business day." : "About 10 minutes. Skip anything you're not sure of; you can stop and come back on this device.";
+    msg.textContent = ""; msg.className = "msg";
+  }
+  function send(subject, extra) {
+    var data = collect(); data._subject = subject; data._template = "table"; data._replyto = data.email || "";
+    if (extra) data["Form stage"] = extra;
+    return fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.success === "false" || j.success === false) throw new Error(j.message || "send failed"); return j; }); });
+  }
+  function fail() {
+    msg.className = "msg err";
+    msg.innerHTML = 'We couldn\'t send that just now. Your answers are saved on this device. Try again, or email <a href="mailto:hi@trentonsound.com">hi@trentonsound.com</a>.';
+  }
+  function validStart() {
+    var ok = true;
+    ["name", "business", "email", "phone"].forEach(function (id) { var el = document.getElementById(id); if (!el.value.trim() || (el.type === "email" && !/^\S+@\S+\.\S+$/.test(el.value))) { ok = false; el.style.borderColor = "var(--err)"; } else el.style.borderColor = ""; });
+    if (!val("Package")) ok = false;
+    if (!ok) { msg.className = "msg err"; msg.textContent = "Please fill in your name, business, email, phone and package."; }
+    return ok;
+  }
+  form.addEventListener("input", save); form.addEventListener("change", save);
+  back.addEventListener("click", function () { if (state.step > 1) { state.step--; save(); show(); window.scrollTo(0, 0); } });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (form._honey.value) return;
+    var list = steps(), cur = list[state.step].getAttribute("data-step");
+    var nextIsDone = list[state.step + 1] && list[state.step + 1].getAttribute("data-step") === "done";
+    if (cur === "start") {
+      if (!validStart()) return;
+      next.disabled = true; next.textContent = "Sending...";
+      send("New website sign-up: " + val("Business") + " (" + val("Package") + ")", "Sign-up (step 1)")
+        .then(function () { state.lead = true; state.step = 1; save(); show(); window.scrollTo(0, 0); })
+        .catch(fail).then(function () { next.disabled = false; if (state.step === 0) next.textContent = "Sign up"; });
+      return;
+    }
+    if (nextIsDone) {
+      next.disabled = true; next.textContent = "Sending...";
+      send("Website intake complete: " + val("Business") + " (" + val("Package") + ")", "Full intake")
+        .then(function () { state.step++; try { localStorage.removeItem(KEY); } catch (e) {} show(); window.scrollTo(0, 0); })
+        .catch(fail).then(function () { next.disabled = false; if (next.textContent === "Sending...") next.textContent = "Send my answers"; });
+      return;
+    }
+    state.step++; save(); show(); window.scrollTo(0, 0);
+  });
+  var q = new URLSearchParams(location.search).get("pkg");
+  restore();
+  if (q && !state.lead) { var r = form.querySelector('[name="Package"][value="' + (q === "restaurant" ? "Restaurant" : "Automotive") + '"]'); if (r) r.checked = true; }
+  show();
+})();
+</script>
+</body>
+</html>
