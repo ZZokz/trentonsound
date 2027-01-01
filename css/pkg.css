@@ -1,5 +1,4 @@
-@font-face{font-family:"Cormorant Garamond";font-weight:300 800;font-display:swap;src:url(/fonts/cormorant.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-weight:300 800;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
 :root{--bg:#060607;--panel:#0d0d0f;--gold:#C9A227;--gold2:#D4AF37;--gold3:#E8CB7A;--white:#F4F1EA;--muted:#B8B2A6;--hair:rgba(212,175,55,.38);--err:#ff8a7a}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
